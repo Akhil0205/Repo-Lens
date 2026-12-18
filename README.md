@@ -106,8 +106,8 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/repolens.git
-cd repolens
+git clone https://github.com/Akhil0205/Repo-Lens.git
+cd Repo-Lens
 ```
 
 ### 2. Start the database
