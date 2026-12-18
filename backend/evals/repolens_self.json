@@ -1,0 +1,22 @@
+[
+  {"question": "How are Python files split into chunks?", "expected_files": ["backend/app/chunking.py"]},
+  {"question": "Where is reciprocal rank fusion implemented?", "expected_files": ["backend/app/retrieval.py"]},
+  {"question": "How does the app clone a GitHub repository?", "expected_files": ["backend/app/ingest.py"]},
+  {"question": "Which folders are skipped while indexing?", "expected_files": ["backend/app/ingest.py"]},
+  {"question": "What instructions is the LLM given about citing sources?", "expected_files": ["backend/app/llm.py"]},
+  {"question": "How are camelCase identifiers split for keyword search?", "expected_files": ["backend/app/text_utils.py"]},
+  {"question": "Where is the HNSW vector index created?", "expected_files": ["backend/app/db.py"]},
+  {"question": "How does the frontend read the streaming answer from the server?", "expected_files": ["frontend/src/api.js"]},
+  {"question": "How are citation markers like [1] turned into clickable links?", "expected_files": ["frontend/src/components/Answer.jsx"]},
+  {"question": "Which embedding model is used by default?", "expected_files": ["backend/app/config.py"]},
+  {"question": "How does the cross-encoder reranker score candidates?", "expected_files": ["backend/app/embeddings.py", "backend/app/retrieval.py"]},
+  {"question": "What happens if indexing a repo fails?", "expected_files": ["backend/app/ingest.py"]},
+  {"question": "How is the MCP search tool defined?", "expected_files": ["backend/app/mcp_server.py"]},
+  {"question": "Which endpoint returns retrieval scores for debugging?", "expected_files": ["backend/app/main.py"]},
+  {"question": "How are server-sent events formatted?", "expected_files": ["backend/app/main.py"]},
+  {"question": "How much conversation history is sent to the model?", "expected_files": ["backend/app/llm.py"]},
+  {"question": "How is mean reciprocal rank calculated?", "expected_files": ["backend/app/eval_metrics.py"]},
+  {"question": "Where are long functions split into overlapping windows?", "expected_files": ["backend/app/chunking.py"]},
+  {"question": "How does the UI show indexing progress for a repo?", "expected_files": ["frontend/src/components/RepoSidebar.jsx"]},
+  {"question": "What database tables does RepoLens use?", "expected_files": ["backend/app/db.py"]}
+]
